@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_USDCAD_USDCAD_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_USDCAD_USDCAD_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 2780,
+  "row_count": 4371,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 106
   },
   "last_candle": {
-    "time": 1796251020,
-    "Time": "2026-12-02T22:37:00.000000000Z",
-    "open": 1.42388,
-    "high": 1.42388,
-    "low": 1.42387,
-    "close": 1.42388,
-    "volume": 4
+    "time": 1796347260,
+    "Time": "2026-12-04T01:21:00.000000000Z",
+    "open": 1.42742,
+    "high": 1.42748,
+    "low": 1.42738,
+    "close": 1.42743,
+    "volume": 87
   },
   "csv_file": "OANDA_USDCAD_USDCAD_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 2780,
+  "csv_row_count": 4371,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 106
   },
   "csv_last_candle": {
-    "time": 1796251020,
-    "Time": "2026-12-02T22:37:00.000000000Z",
-    "open": 1.42388,
-    "high": 1.42388,
-    "low": 1.42387,
-    "close": 1.42388,
-    "volume": 4
+    "time": 1796347260,
+    "Time": "2026-12-04T01:21:00.000000000Z",
+    "open": 1.42742,
+    "high": 1.42748,
+    "low": 1.42738,
+    "close": 1.42743,
+    "volume": 87
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-02T22:38:26.000000000Z",
-  "generated_at": "2026-12-02T22:38:26.000000000Z",
+  "verified_at": "2026-12-04T01:22:24.000000000Z",
+  "generated_at": "2026-12-04T01:22:24.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-01T16:40:00Z",
-        "to": "2026-12-02T22:38:00Z",
+        "from": "2026-12-02T22:32:00Z",
+        "to": "2026-12-04T01:22:00Z",
         "code": 200,
         "msg": "OK"
       }
