@@ -6,7 +6,7 @@
   "chunk_end": "2026-12-31",
   "parquet_file": "OANDA_USDCAD_USDCAD_1_2026-12-01_to_2026-12-31.parquet",
   "data_file": "OANDA_USDCAD_USDCAD_1_2026-12-01_to_2026-12-31.parquet",
-  "row_count": 6357,
+  "row_count": 7943,
   "first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -17,16 +17,16 @@
     "volume": 106
   },
   "last_candle": {
-    "time": 1796640060,
-    "Time": "2026-12-07T10:41:00.000000000Z",
-    "open": 1.42145,
-    "high": 1.42152,
-    "low": 1.42144,
-    "close": 1.42144,
-    "volume": 74
+    "time": 1796736360,
+    "Time": "2026-12-08T13:26:00.000000000Z",
+    "open": 1.42566,
+    "high": 1.42576,
+    "low": 1.42558,
+    "close": 1.42576,
+    "volume": 25
   },
   "csv_file": "OANDA_USDCAD_USDCAD_1_2026-12-01_to_2026-12-31.parquet",
-  "csv_row_count": 6357,
+  "csv_row_count": 7943,
   "csv_first_candle": {
     "time": 1796083200,
     "Time": "2026-12-01T00:00:00.000000000Z",
@@ -37,17 +37,17 @@
     "volume": 106
   },
   "csv_last_candle": {
-    "time": 1796640060,
-    "Time": "2026-12-07T10:41:00.000000000Z",
-    "open": 1.42145,
-    "high": 1.42152,
-    "low": 1.42144,
-    "close": 1.42144,
-    "volume": 74
+    "time": 1796736360,
+    "Time": "2026-12-08T13:26:00.000000000Z",
+    "open": 1.42566,
+    "high": 1.42576,
+    "low": 1.42558,
+    "close": 1.42576,
+    "volume": 25
   },
   "status": "VERIFIED_PARTIAL",
-  "verified_at": "2026-12-07T10:42:40.000000000Z",
-  "generated_at": "2026-12-07T10:42:40.000000000Z",
+  "verified_at": "2026-12-08T13:27:26.000000000Z",
+  "generated_at": "2026-12-08T13:27:26.000000000Z",
   "download_request": {
     "total_api_blocks_in_run": 1,
     "chunk_api_blocks": 1,
@@ -55,8 +55,8 @@
     "permanent_error_details": [],
     "all_block_outcomes": [
       {
-        "from": "2026-12-04T21:54:00Z",
-        "to": "2026-12-07T10:42:00Z",
+        "from": "2026-12-07T10:36:00Z",
+        "to": "2026-12-08T13:27:00Z",
         "code": 200,
         "msg": "OK"
       }
